@@ -7,6 +7,7 @@ An ESP32-based five-finger robotic hand featuring real-time camera-based hand ge
 This project focuses on developing a robotic hand capable of replicating human finger movements using camera-based hand tracking. A Python application processes hand gestures through a computer camera and communicates the corresponding servo positions to an ESP32 over Wi-Fi.
 
 The ESP32 also hosts a web-based interface that allows individual finger movements to be controlled manually through a browser.
+![Complete Robotic Hand](https://github.com/user-attachments/assets/5762e796-10ce-4243-9b2a-b47fa4f74ed2)
 
 ## Key Features
 
